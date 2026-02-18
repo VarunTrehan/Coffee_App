@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "215146643726",
+    "project_id": "coffeeapp-360db",
+    "storage_bucket": "coffeeapp-360db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:215146643726:android:c6eba9db9f90cb5091575f",
+        "android_client_info": {
+          "package_name": "com.example.coffeeapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaf6MF1QCv7h4BLZ_Xv6JbAzGgClm-104"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

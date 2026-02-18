@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/_45sdp"
+    android:textColor="@color/darkBrown"
+    android:text="title"
+    android:padding="@dimen/_12sdp"
+    android:textSize="@dimen/_16ssp"
+    android:layout_marginHorizontal="@dimen/_8sdp"
+    android:textAlignment="center"
+    android:id="@+id/titleCat"
+    android:background="@drawable/white_full_corner_bg">
+
+</TextView>
